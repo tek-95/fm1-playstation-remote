@@ -126,8 +126,6 @@ picks the window up again when the next stream opens.
 
 ### FM-1 → gamepad
 
-![FM-1 controls](docs/fm1-controls.svg)
-
 | FM-1 | Gamepad |
 |---|---|
 | F3 / F#3 or G#3 / G3 / A3 | left stick ← / ↑ / ↓ / → |
@@ -150,6 +148,8 @@ picks the window up again when the next stream opens.
 A knob turn holds the stick for 45 ms per click (`encoder_ms_per_click` in `controls.json`), so it suits camera
 nudges rather than long pans. MASTER, SELECT, ALGORITHM, PRESETS, OCT−, OCT+, EDIT, GLO, SAVE, ARP, SEQ and the
 remaining keys are free.
+
+![FM-1 controls](docs/fm1-controls.svg)
 
 ### Mac keyboard → gamepad (chiaki-ng)
 
