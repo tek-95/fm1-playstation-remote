@@ -341,6 +341,19 @@ def find_window(name):
     return best
 
 
+def trim_bars(img, dark=24):
+    """Cut the black bars a player window adds around a picture of another aspect ratio."""
+    a = np.asarray(img)[::4, ::4, :3].max(axis=2)
+    rows = np.nonzero(a.max(axis=1) > dark)[0]
+    cols = np.nonzero(a.max(axis=0) > dark)[0]
+    if len(rows) < 8 or len(cols) < 8:                # an all-dark frame: keep it as it is
+        return img
+    box = (cols[0] * 4, rows[0] * 4, min(img.size[0], cols[-1] * 4 + 4), min(img.size[1], rows[-1] * 4 + 4))
+    if box[2] - box[0] < img.size[0] * 0.5 or box[3] - box[1] < img.size[1] * 0.5:
+        return img                                    # a dark scene, not bars: do not zoom into it
+    return img.crop(box)
+
+
 def grab_window(name, titlebar=28):
     """Frames of one application window, even when other windows cover it; the title bar is cut off."""
     import Quartz
@@ -366,7 +379,7 @@ def grab_window(name, titlebar=28):
             continue
         raw = Quartz.CGDataProviderCopyData(Quartz.CGImageGetDataProvider(cg))
         img = Image.frombuffer("RGBX", (w, h), bytes(raw), "raw", "BGRX", Quartz.CGImageGetBytesPerRow(cg), 1)
-        yield fit(img.crop((0, min(titlebar, h - 1), w, h)))
+        yield fit(trim_bars(img.crop((0, min(titlebar, h - 1), w, h))))
 
 
 def latest(gen, mode):
