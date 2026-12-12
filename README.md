@@ -9,8 +9,6 @@ one USB cable between the synth and a Mac.
 The frame on the screen is a real one from Grand Theft Auto VI, saved by `rfm_bridge.py snap` exactly as the synth
 draws it (`fine` mode, saturation 1.6) and placed on M-VAVE's product photo of the FM-1.
 
-![FM-1 controls](docs/fm1-controls.svg)
-
 ## How it works
 
 ```
@@ -127,6 +125,8 @@ picks the window up again when the next stream opens.
 ## Controls
 
 ### FM-1 → gamepad
+
+![FM-1 controls](docs/fm1-controls.svg)
 
 | FM-1 | Gamepad |
 |---|---|
