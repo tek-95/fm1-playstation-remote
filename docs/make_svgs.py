@@ -66,8 +66,14 @@ def fm1():
 
     # display
     s.append(f'<rect x="290" y="82" width="250" height="250" rx="8" fill="#000" stroke="{EDGE}" stroke-width="3"/>')
-    s.append(text(415, 198, "240 × 240 screen", 16, DIM))
-    s.append(text(415, 222, "the game picture", 14, DIM))
+    shot = OUT / "screen.png"                         # optional: a real frame, as `rfm_bridge.py snap` saves it
+    if shot.exists():
+        import base64
+        data = base64.b64encode(shot.read_bytes()).decode()
+        s.append(f'<image x="295" y="87" width="240" height="240" href="data:image/png;base64,{data}"/>')
+    else:
+        s.append(text(415, 198, "240 × 240 screen", 16, DIM))
+        s.append(text(415, 222, "the game picture", 14, DIM))
 
     # right: KN1..KN4
     kn = [("KN1", "RS ← →", C["rs"]), ("KN2", "RS ↑ ↓", C["rs"]), ("KN3", "RS ← →", C["rs"]), ("KN4", "RS ↑ ↓", C["rs"])]

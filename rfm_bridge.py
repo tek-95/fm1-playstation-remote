@@ -6,6 +6,7 @@
   rfm_bridge.py image FILE            show a picture
   rfm_bridge.py screen                stream a window (or a screen region) to the synth
   rfm_bridge.py play                  stream + synth keys and knobs as Mac key presses + sound (Ctrl-C quits)
+  rfm_bridge.py snap [FILE]           save the 240x240 picture the synth would show now (no synth needed)
 
 Run with --help for the options. Protocol: docs/PROTOCOL.md in github.com/Quixotic7/RemoteFM1.
 """
@@ -218,6 +219,28 @@ def encode(img, mode):
     raise SystemExit("mode: raw | pal16 | pal16d | pal4 | tile | fine")
 
 
+def decode(rects):
+    """Encoded rectangles -> the 240x240 picture the synth draws from them (RAW and PAL)."""
+    out = np.zeros((H, W, 3), np.uint8)
+    for r in rects:
+        x, y, w, h, enc = r[:5]
+        if enc == ENC_RAW:
+            v = np.frombuffer(r[5:5 + w * h * 2], ">u2").reshape(h, w).astype(np.uint32)
+        elif enc == ENC_PAL:
+            n = r[5]
+            pal = np.frombuffer(r[6:6 + 2 * n], ">u2").astype(np.uint32)
+            bpp = 1 if n <= 2 else (2 if n <= 4 else 4)
+            data = np.frombuffer(r[6 + 2 * n:], np.uint8).reshape(h, -1)
+            bits = np.unpackbits(data, axis=1).reshape(h, -1, bpp)
+            idx = (bits * (1 << np.arange(bpp - 1, -1, -1))).sum(-1)[:, :w]
+            v = pal[idx]
+        else:
+            continue
+        rgb = np.stack([(v >> 11) << 3, ((v >> 5) & 63) << 2, (v & 31) << 3], -1).astype(np.uint8)
+        out[y:y + h, x:x + w] = rgb
+    return Image.fromarray(out, "RGB")
+
+
 def fit(img):
     """Any picture -> 240x240 RGB, with the saturation and contrast settings applied."""
     out = _fit(img)
@@ -380,8 +403,8 @@ def source(a):
 # ---------------------------------------------------------------- command line
 def main():
     ap = argparse.ArgumentParser(description="Mac window -> FM-1 screen, FM-1 panel -> Mac keys, Mac sound -> FM-1")
-    ap.add_argument("cmd", choices=["hello", "bench", "image", "screen", "play"])
-    ap.add_argument("file", nargs="?", help="picture for the image command")
+    ap.add_argument("cmd", choices=["hello", "bench", "image", "screen", "play", "snap"])
+    ap.add_argument("file", nargs="?", help="picture for image, output PNG for snap")
     ap.add_argument("--window", default="chiaki", help='application whose window to capture (default "chiaki")')
     ap.add_argument("--region", help="capture a screen region X,Y,W,H instead of a window")
     ap.add_argument("--mode", default="fine", help="colour: pal4 | pal16 | pal16d | tile | fine | raw (default fine)")
@@ -402,6 +425,12 @@ def main():
     FIT, SAT, CON = a.fit, a.sat, a.contrast
     if a.secs is None:
         a.secs = 86400.0 if a.cmd == "play" else 6.0
+    if a.cmd == "snap":                               # no synth needed: save what it would show now
+        g = grab_screen([int(v) for v in a.region.split(",")]) if a.region else grab_window(a.window)
+        img = decode(encode(next(g), a.mode))
+        img.save(a.file or "snap.png")
+        print("saved", a.file or "snap.png", "(240x240, %s, fit %s, sat %s)" % (a.mode, FIT, SAT))
+        return
     u = Unit()
     ctl = snd = cap = None
     try:
