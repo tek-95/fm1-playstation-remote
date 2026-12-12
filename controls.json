@@ -1,0 +1,47 @@
+{
+  "_comment": "FM-1 -> Mac keys. keys: synth key number (0 = F3 ... 26 = G5). buttons: button name. encoders: knob number -> [key when turned left, key when turned right]. The Mac keys match chiaki-ng's keymap with the sticks remapped to WASD and IJKL (see README).",
+  "_gamepad": "w/a/s/d = left stick; i/j/k/l = right stick; arrows = D-pad; return = Cross; backspace = Circle; \\ = Square; c = Triangle; 2/3 = L1/R1; 1/4 = L2/R2; 5/6 = L3/R3; o = Options; f = Create; t = touchpad; escape = PS",
+  "_encoders": "Knob numbers: 0 SELECT, 1 ALGORITHM, 2..5 KN1..KN4, 6 PRESETS. KN1 and KN3 move the right stick left/right, KN2 and KN4 up/down.",
+  "_actions": "actions: synth button -> bridge action. fit = picture format: crop -> box -> stretch. mode = colour: pal16 -> tile -> fine. sat = saturation: 1.0 -> 1.3 -> 1.6 -> 2.0.",
+  "keys": {
+    "0": "a",
+    "1": "w",
+    "2": "s",
+    "3": "w",
+    "4": "d",
+    "7": "left",
+    "8": "up",
+    "9": "down",
+    "10": "up",
+    "11": "right",
+    "12": "2",
+    "14": "1",
+    "16": "5",
+    "18": "6",
+    "19": "\\",
+    "20": "c",
+    "21": "return",
+    "22": "c",
+    "23": "backspace",
+    "24": "3",
+    "26": "4"
+  },
+  "buttons": {
+    "PLAY": "o",
+    "REC": "f",
+    "HOME": "escape",
+    "SEL": "t"
+  },
+  "encoders": {
+    "2": ["j", "l"],
+    "3": ["i", "k"],
+    "4": ["j", "l"],
+    "5": ["i", "k"]
+  },
+  "encoder_ms_per_click": 45,
+  "actions": {
+    "FX": "fit",
+    "ENV": "mode",
+    "LFO": "sat"
+  }
+}

@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="700" viewBox="0 0 1240 700">
+<rect width="1240" height="700" fill="#14161c"/>
+<text x="620.0" y="40" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#e8eaf0" text-anchor="middle" font-weight="bold">M-VAVE FM-1 as a PS5 gamepad</text>
+<rect x="40" y="62" width="1160" height="300" rx="18" fill="#23262f" stroke="#3a3f4b" stroke-width="2"/>
+<circle cx="110" cy="120" r="26" fill="#111318" stroke="#4a4f5c" stroke-width="4"/>
+<line x1="110" y1="100" x2="110" y2="112" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="110" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">MASTER</text>
+<circle cx="200" cy="120" r="26" fill="#111318" stroke="#4a4f5c" stroke-width="4"/>
+<line x1="200" y1="100" x2="200" y2="112" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="200" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">SELECT</text>
+<circle cx="110" cy="215" r="26" fill="#111318" stroke="#4a4f5c" stroke-width="4"/>
+<line x1="110" y1="195" x2="110" y2="207" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="110" y="259" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">PRESETS</text>
+<circle cx="200" cy="215" r="26" fill="#111318" stroke="#4a4f5c" stroke-width="4"/>
+<line x1="200" y1="195" x2="200" y2="207" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="200" y="259" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">ALGORITHM</text>
+<rect x="78" y="290" width="64" height="28" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="110.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">OCT−</text>
+<rect x="168" y="290" width="64" height="28" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="200.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">OCT+</text>
+<rect x="290" y="82" width="250" height="250" rx="8" fill="#000" stroke="#3a3f4b" stroke-width="3"/>
+<text x="415" y="198" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#8a90a0" text-anchor="middle" font-weight="normal">240 × 240 screen</text>
+<text x="415" y="222" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8a90a0" text-anchor="middle" font-weight="normal">the game picture</text>
+<circle cx="640" cy="118" r="26" fill="#111318" stroke="#a970ff" stroke-width="4"/>
+<line x1="640" y1="98" x2="640" y2="110" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="640" y="162" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">KN1</text>
+<text x="640" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#a970ff" text-anchor="middle" font-weight="normal">RS ← →</text>
+<circle cx="790" cy="118" r="26" fill="#111318" stroke="#a970ff" stroke-width="4"/>
+<line x1="790" y1="98" x2="790" y2="110" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="790" y="162" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">KN2</text>
+<text x="790" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#a970ff" text-anchor="middle" font-weight="normal">RS ↑ ↓</text>
+<circle cx="940" cy="118" r="26" fill="#111318" stroke="#a970ff" stroke-width="4"/>
+<line x1="940" y1="98" x2="940" y2="110" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="940" y="162" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">KN3</text>
+<text x="940" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#a970ff" text-anchor="middle" font-weight="normal">RS ← →</text>
+<circle cx="1090" cy="118" r="26" fill="#111318" stroke="#a970ff" stroke-width="4"/>
+<line x1="1090" y1="98" x2="1090" y2="110" stroke="#e8eaf0" stroke-width="3" stroke-linecap="round"/>
+<text x="1090" y="162" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a90a0" text-anchor="middle" font-weight="bold">KN4</text>
+<text x="1090" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#a970ff" text-anchor="middle" font-weight="normal">RS ↑ ↓</text>
+<rect x="586" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#22c3c3" stroke-width="3"/>
+<text x="623.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">FX</text>
+<text x="623.0" y="243" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#22c3c3" text-anchor="middle" font-weight="normal">format</text>
+<rect x="686" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#c9ced8" stroke-width="3"/>
+<text x="723.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">SEL</text>
+<text x="723.0" y="243" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9ced8" text-anchor="middle" font-weight="normal">touchpad</text>
+<rect x="786" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#22c3c3" stroke-width="3"/>
+<text x="823.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">ENV</text>
+<text x="823.0" y="243" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#22c3c3" text-anchor="middle" font-weight="normal">colour</text>
+<rect x="886" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#22c3c3" stroke-width="3"/>
+<text x="923.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">LFO</text>
+<text x="923.0" y="243" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#22c3c3" text-anchor="middle" font-weight="normal">saturation</text>
+<rect x="986" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="1023.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">EDIT</text>
+<rect x="1086" y="196" width="74" height="30" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="1123.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">GLO</text>
+<rect x="586" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#c9ced8" stroke-width="3"/>
+<text x="623.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">HOME</text>
+<text x="623.0" y="319" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9ced8" text-anchor="middle" font-weight="normal">PS</text>
+<rect x="686" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="723.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">SAVE</text>
+<rect x="786" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="823.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">ARP</text>
+<rect x="886" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#4a4f5c" stroke-width="3"/>
+<text x="923.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">SEQ</text>
+<rect x="986" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#c9ced8" stroke-width="3"/>
+<text x="1023.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">PLAY</text>
+<text x="1023.0" y="319" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9ced8" text-anchor="middle" font-weight="normal">Options</text>
+<rect x="1086" y="272" width="74" height="30" rx="6" fill="#111318" stroke="#c9ced8" stroke-width="3"/>
+<text x="1123.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e8eaf0" text-anchor="middle" font-weight="bold">REC</text>
+<text x="1123.0" y="319" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9ced8" text-anchor="middle" font-weight="normal">Create</text>
+<rect x="60" y="400" width="67" height="200" rx="5" fill="#4f8cff" stroke="#0b0c10" stroke-width="2"/>
+<text x="93.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">LS ←</text>
+<text x="93.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">F3</text>
+<rect x="130" y="400" width="67" height="200" rx="5" fill="#4f8cff" stroke="#0b0c10" stroke-width="2"/>
+<text x="163.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">LS ↓</text>
+<text x="163.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">G3</text>
+<rect x="200" y="400" width="67" height="200" rx="5" fill="#4f8cff" stroke="#0b0c10" stroke-width="2"/>
+<text x="233.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">LS →</text>
+<text x="233.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">A3</text>
+<rect x="270" y="400" width="67" height="200" rx="5" fill="#f4f5f8" stroke="#0b0c10" stroke-width="2"/>
+<text x="303.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold"></text>
+<text x="303.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">B3</text>
+<rect x="340" y="400" width="67" height="200" rx="5" fill="#38c172" stroke="#0b0c10" stroke-width="2"/>
+<text x="373.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">◀</text>
+<text x="373.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">C4</text>
+<rect x="410" y="400" width="67" height="200" rx="5" fill="#38c172" stroke="#0b0c10" stroke-width="2"/>
+<text x="443.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">▼</text>
+<text x="443.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">D4</text>
+<rect x="480" y="400" width="67" height="200" rx="5" fill="#38c172" stroke="#0b0c10" stroke-width="2"/>
+<text x="513.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">▶</text>
+<text x="513.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">E4</text>
+<rect x="550" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="583.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">L1</text>
+<text x="583.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">F4</text>
+<rect x="620" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="653.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">L2</text>
+<text x="653.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">G4</text>
+<rect x="690" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="723.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">L3</text>
+<text x="723.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">A4</text>
+<rect x="760" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="793.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">R3</text>
+<text x="793.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">B4</text>
+<rect x="830" y="400" width="67" height="200" rx="5" fill="#ff6b9a" stroke="#0b0c10" stroke-width="2"/>
+<text x="863.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">□</text>
+<text x="863.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">C5</text>
+<rect x="900" y="400" width="67" height="200" rx="5" fill="#ff6b9a" stroke="#0b0c10" stroke-width="2"/>
+<text x="933.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">✕</text>
+<text x="933.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">D5</text>
+<rect x="970" y="400" width="67" height="200" rx="5" fill="#ff6b9a" stroke="#0b0c10" stroke-width="2"/>
+<text x="1003.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">○</text>
+<text x="1003.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">E5</text>
+<rect x="1040" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="1073.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">R1</text>
+<text x="1073.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">F5</text>
+<rect x="1110" y="400" width="67" height="200" rx="5" fill="#ffa53a" stroke="#0b0c10" stroke-width="2"/>
+<text x="1143.5" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#111318" text-anchor="middle" font-weight="bold">R2</text>
+<text x="1143.5" y="586" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2a2d36" text-anchor="middle" font-weight="normal">G5</text>
+<rect x="106.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#4f8cff" stroke-width="3"/>
+<text x="128.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4f8cff" text-anchor="middle" font-weight="bold">LS ↑</text>
+<text x="128.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">F#3</text>
+<rect x="176.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#4f8cff" stroke-width="3"/>
+<text x="198.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4f8cff" text-anchor="middle" font-weight="bold">LS ↑</text>
+<text x="198.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">G#3</text>
+<rect x="246.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#0b0c10" stroke-width="3"/>
+<text x="268.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">A#3</text>
+<rect x="386.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#38c172" stroke-width="3"/>
+<text x="408.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#38c172" text-anchor="middle" font-weight="bold">▲</text>
+<text x="408.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">C#4</text>
+<rect x="456.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#38c172" stroke-width="3"/>
+<text x="478.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#38c172" text-anchor="middle" font-weight="bold">▲</text>
+<text x="478.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">D#4</text>
+<rect x="596.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#0b0c10" stroke-width="3"/>
+<text x="618.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">F#4</text>
+<rect x="666.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#0b0c10" stroke-width="3"/>
+<text x="688.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">G#4</text>
+<rect x="736.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#0b0c10" stroke-width="3"/>
+<text x="758.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">A#4</text>
+<rect x="876.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#ff6b9a" stroke-width="3"/>
+<text x="898.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ff6b9a" text-anchor="middle" font-weight="bold">△</text>
+<text x="898.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">C#5</text>
+<rect x="946.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#ff6b9a" stroke-width="3"/>
+<text x="968.5" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ff6b9a" text-anchor="middle" font-weight="bold">△</text>
+<text x="968.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">D#5</text>
+<rect x="1086.5" y="400" width="44" height="118" rx="4" fill="#15171d" stroke="#0b0c10" stroke-width="3"/>
+<text x="1108.5" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8a90a0" text-anchor="middle" font-weight="normal">F#5</text>
+<rect x="60" y="643" width="16" height="16" rx="3" fill="#4f8cff"/>
+<text x="84" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">left stick</text>
+<rect x="178.0" y="643" width="16" height="16" rx="3" fill="#a970ff"/>
+<text x="202.0" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">right stick</text>
+<rect x="303.4" y="643" width="16" height="16" rx="3" fill="#38c172"/>
+<text x="327.4" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">D-pad</text>
+<rect x="384.4" y="643" width="16" height="16" rx="3" fill="#ff6b9a"/>
+<text x="408.4" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">face buttons</text>
+<rect x="517.2" y="643" width="16" height="16" rx="3" fill="#ffa53a"/>
+<text x="541.2" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">L/R</text>
+<rect x="583.4000000000001" y="643" width="16" height="16" rx="3" fill="#c9ced8"/>
+<text x="607.4000000000001" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">PS / Options / Create / touchpad</text>
+<rect x="864.2" y="643" width="16" height="16" rx="3" fill="#22c3c3"/>
+<text x="888.2" y="656" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#e8eaf0" text-anchor="start" font-weight="normal">picture settings</text>
+<text x="60" y="684" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8a90a0" text-anchor="start" font-weight="normal">Two black keys repeat LS ↑ and ▲, and C#5 repeats △, so the main keys sit under one hand. Unmarked controls are free.</text>
+</svg>
